@@ -20,3 +20,19 @@ Colby's Cheesy Cheddar Adventure is a 3D Platformer game for the Windows PC plat
 
 Colby must venture through different locations with varying themes, enemies, and platforming challenges to reach the location of this mysterious gem. Using his agile mouse body, he can dash, jump, and also pack a punch. While getting to the end of the level is all well and good, there are also special collectables to find, and achievements to be scored.
 
+## Target Audience
+This game is primarily intended for young audiences from ages 6 and up, however it is also intended to be played and enjoyed by pre-existing fans of the genre of any age.
+**Primary:**
+* Non-gender specific
+* Ages 6-12
+* Plays games
+
+**Secondary:**
+* Non-gender specific
+* Age 13+
+* Plays games in spare time
+* Possible experience in the genre
+
+## Gameplay Overview
+# Primary Features
+
