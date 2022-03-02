@@ -34,5 +34,21 @@ This game is primarily intended for young audiences from ages 6 and up, however 
 * Possible experience in the genre
 
 ## Gameplay Overview
-# Primary Features
-
+### Primary Features
+* Level Goal
+* Punching
+* Jumping
+* Standard Collectables
+* Enemies
+### Secondary Features
+* Health Bar
+* Lives
+* Special Collectables
+* Achievements
+### Input Methods
+_Uses Mouse and Keyboard_
+* Mouse Camera Movement
+* WASD Movement (Forwards, Backwards, Left, Right)
+* Space (Jump)
+* Mouse 0 (Punch)
+* ESC (Pause)
