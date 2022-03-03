@@ -66,6 +66,8 @@ _Main Game HUD_
 ![Main Game HUD (PAUSED)](https://user-images.githubusercontent.com/16756122/156470297-8526ba41-ef23-4732-adf3-4ea5d8ba3eb9.png)
 _Pause Menu_
 
+***
+
 The UI design here is aiming to have a simple style, featuring the Lives and Health in the top-right, and putting the collectables in the top-left. A goal is to have the U.I togglable like Crash Bandicoot to give even more UX agency by removing potential clutter at any given time.
 To help give a quick glimpse and reminder into the player's progress so far, the menu screen aims to display a scenic image or render of the current level saved. Otherwise, a default image will be used.
 
