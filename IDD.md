@@ -52,3 +52,24 @@ _Uses Mouse and Keyboard_
 * Space (Jump)
 * Mouse 0 (Punch)
 * ESC (Pause)
+## Flowchart
+![Flowchart](https://user-images.githubusercontent.com/16756122/156470150-d69f0025-78b7-462f-81ba-c07a1d0525b5.png)
+## Wireframes
+![Title Screen](https://user-images.githubusercontent.com/16756122/156470279-de79061c-ad6e-4653-9687-045ea686843f.png)
+_Title Screen_
+![Options Screen - AUDIO](https://user-images.githubusercontent.com/16756122/156470284-7a85c9c1-9b30-438f-ace4-b4b3e43c9c31.png)
+_Options Screen (Audio Tab)_
+![Options Screen - GRAPHICS](https://user-images.githubusercontent.com/16756122/156470286-e015a547-a3b2-471e-93e2-a82614f2ed17.png)
+_Options Screen (Graphics Tab)_
+![Main Game HUD](https://user-images.githubusercontent.com/16756122/156470292-c300b5dd-0a4e-4708-80aa-ed396a58bcbc.png)
+_Main Game HUD_
+![Main Game HUD (PAUSED)](https://user-images.githubusercontent.com/16756122/156470297-8526ba41-ef23-4732-adf3-4ea5d8ba3eb9.png)
+_Pause Menu_
+
+The UI design here is aiming to have a simple style, featuring the Lives and Health in the top-right, and putting the collectables in the top-left. A goal is to have the U.I togglable like Crash Bandicoot to give even more UX agency by removing potential clutter at any given time.
+To help give a quick glimpse and reminder into the player's progress so far, the menu screen aims to display a scenic image or render of the current level saved. Otherwise, a default image will be used.
+
+Due to the primarily younger audience, keeping it simple, but colorful is the goal: due to their short attention span, adding U.I elements that require constant focus or are overwhelming will harm the UX, thus I want simple title screens, pause menus, and options screens for the sake of clarity and navigation quality.
+## Trello and Figma links
+**[Trello](https://trello.com/invite/b/6JHihHYl/98628efa17a6c0c076a5beb65134a601/ccca-project)**
+**[Figma](https://www.figma.com/file/9Vg38avSHAUbLv3hLcblCK/Colby-IDD-Wireframes?node-id=0%3A1)**
