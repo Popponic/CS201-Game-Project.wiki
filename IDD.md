@@ -53,7 +53,7 @@ _Uses Mouse and Keyboard_
 * Mouse 0 (Punch)
 * ESC (Pause)
 ## Flowchart
-![Flowchart](https://user-images.githubusercontent.com/16756122/156470150-d69f0025-78b7-462f-81ba-c07a1d0525b5.png)
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/16756122/156473393-4c6f1131-023e-4eac-b7bc-a01364fad51d.png)
 ## Wireframes
 ![Title Screen](https://user-images.githubusercontent.com/16756122/156470279-de79061c-ad6e-4653-9687-045ea686843f.png)
 _Title Screen_
