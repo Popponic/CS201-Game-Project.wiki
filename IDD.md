@@ -72,4 +72,5 @@ To help give a quick glimpse and reminder into the player's progress so far, the
 Due to the primarily younger audience, keeping it simple, but colorful is the goal: due to their short attention span, adding U.I elements that require constant focus or are overwhelming will harm the UX, thus I want simple title screens, pause menus, and options screens for the sake of clarity and navigation quality.
 ## Trello and Figma links
 **[Trello](https://trello.com/invite/b/6JHihHYl/98628efa17a6c0c076a5beb65134a601/ccca-project)**
+
 **[Figma](https://www.figma.com/file/9Vg38avSHAUbLv3hLcblCK/Colby-IDD-Wireframes?node-id=0%3A1)**
