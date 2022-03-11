@@ -20,8 +20,30 @@ Colby's Cheesy Cheddar Adventure is a 3D Platformer game for the Windows PC plat
 
 Colby must venture through different locations with varying themes, enemies, and platforming challenges to reach the location of this mysterious gem. Using his agile mouse body, he can dash, jump, and also pack a punch. While getting to the end of the level is all well and good, there are also special collectables to find, and achievements to be scored.
 
+## Project Parameters (Subject to change)
+**Project Duration:** To be determined.
+**Budget:** $0 (Unlikely to change, but will update if it comes to change)
+**Alpha Due:** 1-2 Weeks prior to project deadline.
+**Engine:** Unity 2021.2.13f1 (May change later in development with updates)
+**Target Platform:** Microsoft Windows (PC)
+**Programming Language:** C#
+**Team Size: 1 (Jesse Simpson)**
+
+### System Requirements (Subject to change)
+As the game is not yet developed, and is only being developed on one system, these specifications are based on that system alone. These specifications ideally will change per testing on other systems.
+* **CPU** Ryzen 5 5600X
+* **RAM** 16GB (Using dual 8GB stick DDR4, 3200Mhz specifically)
+* **GPU** NVIDIA GeForce RTX 3070 Ti
+* **Storage Size:** Undetermined, subject to change.
+
+### Additional Software Used
+* Trello - Project Management
+* Github - Version Control, Documentation
+
+
 ## Target Audience
-This game is primarily intended for young audiences from ages 6 and up, however it is also intended to be played and enjoyed by pre-existing fans of the genre of any age.
+This game is primarily intended for young audiences from ages 6 and up, however it is also intended to be played and enjoyed by pre-existing fans of the genre of any age. The goal is a relatively easy main path, with increasing difficulty for the primary audience. The secondary goal is additional special collectables and achievements with hard methods to obtain for the hardcore audience.
+
 **Primary:**
 * Non-gender specific
 * Ages 6-12
@@ -35,11 +57,11 @@ This game is primarily intended for young audiences from ages 6 and up, however 
 
 ## Gameplay Overview
 ### Primary Features
-* Level Goal
-* Punching
-* Jumping
-* Standard Collectables
-* Enemies
+* **3D Platforming:** Basic jumping, enemy bopping (on the head), and coin collecting through multiple levels to reach the goal. Levels are intended to have a linear progression, but supply secret/alternate routes for the more seasoned players.
+* **Punching:** _(Low Priority)_ The ability to punch enemies directly instead of jumping on their heads. Allows for enemies with protected heads to be defeated by punching straight on instead.
+* **Jumping:** A basic aspect of any platformer. Jumping that allows platforming between platforms, bouncing on enemies, and avoiding death pits.
+* **Standard Collectables:** Items like Cheese or Coins that the player can collect, collecting over 99 coins rewards a life and resets the counter to 0. May also be used for guiding the player through the level and to some secret areas for those with a keen eye.
+* **Enemies:** Simple enemies that move using a waypoint system, potentially ones that also chase the player. Should have an exposed head area to take damage from, unless specified otherwise.
 ### Secondary Features
 * Health Bar
 * Lives
